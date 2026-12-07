@@ -1,0 +1,5 @@
+*.pt
+*.onnx
+datasets/
+aihub_raw/
+*.zip
